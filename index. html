@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deal Hunter - Best Deals</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f5f7;
+  color: #222;
+}
+
+header {
+  background: #101828;
+  color: white;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+header h1 {
+  color: #ffcc00;
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  margin-bottom: 0;
+}
+
+nav {
+  background: #ffcc00;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: #111;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.hero h2 {
+  font-size: 27px;
+}
+
+.search {
+  padding: 12px;
+  width: 85%;
+  max-width: 400px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px #ddd;
+}
+
+.card h3 {
+  margin-top: 10px;
+}
+
+.price {
+  color: #e63946;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+button {
+  background: #ffcc00;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  background: #101828;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>DEAL HUNTER</h1>
+<p>Hunt Deals. Save More. Shop Smart.</p>
+</header>
+
+<nav>
+<a href="#india">India</a>
+<a href="#usa">USA</a>
+<a href="#about">About</a>
+</nav>
+
+<section class="hero">
+<h2>Discover Amazing Deals!</h2>
+<p>Find products worth buying at great prices.</p>
+<input class="search" id="search"
+placeholder="Search products..."
+oninput="filterDeals()">
+</section>
+
+<h2 id="india" style="text-align:center">🇮🇳 India Deals</h2>
+
+<div class="container" id="indiaDeals">
+
+<div class="card">
+<h3>Wireless Earbuds</h3>
+<p>Discover affordable wireless earbuds.</p>
+<p class="price">Check latest price</p>
+<button onclick="alert('Add your Amazon India affiliate link here')">
+View Deal
+</button>
+</div>
+
+<div class="card">
+<h3>Smart Watch</h3>
+<p>Explore smart watches and accessories.</p>
+<p class="price">Check latest price</p>
+<button onclick="alert('Add your Amazon India affiliate link here')">
+View Deal
+</button>
+</div>
+
+</div>
+
+<h2 id="usa" style="text-align:center">🇺🇸 USA Deals</h2>
+
+<div class="container" id="usaDeals">
+
+<div class="card">
+<h3>Bluetooth Speaker</h3>
+<p>Explore popular Bluetooth speakers.</p>
+<p class="price">Check latest price</p>
+<button onclick="alert('Add your Amazon USA affiliate link here')">
+View Deal
+</button>
+</div>
+
+<div class="card">
+<h3>Gaming Accessories</h3>
+<p>Discover gaming accessories and gadgets.</p>
+<p class="price">Check latest price</p>
+<button onclick="alert('Add your Amazon USA affiliate link here')">
+View Deal
+</button>
+</div>
+
+</div>
+
+<section id="about" style="text-align:center;padding:25px">
+<h2>About Deal Hunter</h2>
+<p>We help shoppers discover interesting products and deals in India and USA.</p>
+<p>Some links may be affiliate links. We may earn a commission from qualifying purchases.</p>
+</section>
+
+<footer>
+<p>© 2026 Deal Hunter. All Rights Reserved.</p>
+<p>Hunt Deals. Save More.</p>
+</footer>
+
+<script>
+function filterDeals() {
+  let input = document.getElementById("search").value.toLowerCase();
+  let cards = document.querySelectorAll(".card");
+
+  cards.forEach(card => {
+    card.style.display =
+      card.innerText.toLowerCase().includes(input)
+      ? "" : "none";
+  });
+}
+</script>
+
+</body>
+</html>
