@@ -314,32 +314,30 @@ footer {
     Explore Your Vibe ✨
 </h2>
 
-<div class="categories">
+<div class="categories"><div class="category" onclick="filterCategory('Tech')">
+    <div>🎧</div>
+    <p>Tech</p>
+</div>
 
-    <div class="category" onclick="searchCategory('Electronics')">
-        <div>🎧</div>
-        <p>Tech</p>
-    </div>
+<div class="category" onclick="filterCategory('Fashion')">
+    <div>👟</div>
+    <p>Fashion</p>
+</div>
 
-    <div class="category" onclick="searchCategory('Fashion')">
-        <div>👟</div>
-        <p>Fashion</p>
-    </div>
+<div class="category" onclick="filterCategory('Gaming')">
+    <div>🎮</div>
+    <p>Gaming</p>
+</div>
 
-    <div class="category" onclick="searchCategory('Gaming')">
-        <div>🎮</div>
-        <p>Gaming</p>
-    </div>
+<div class="category" onclick="filterCategory('Beauty')">
+    <div>💄</div>
+    <p>Beauty</p>
+</div>
 
-    <div class="category" onclick="searchCategory('Beauty')">
-        <div>💄</div>
-        <p>Beauty</p>
-    </div>
-
-    <div class="category" onclick="searchCategory('Home')">
-        <div>🏠</div>
-        <p>Home</p>
-    </div>
+<div class="category" onclick="filterCategory('Home')">
+    <div>🏠</div>
+    <p>Home</p>
+</div>
 
 </div>
 
@@ -670,12 +668,29 @@ function searchAmazon() {
 
 }
 
-function searchCategory(category) {
+function filterCategory(category) {
 
-    window.open(
-        getAmazon() + encodeURIComponent(category),
-        "_blank"
-    );
+    const products = document.querySelectorAll(".card");
+
+    const keywords = {
+        Tech: ["tech", "electronics"],
+        Fashion: ["fashion"],
+        Gaming: ["gaming"],
+        Beauty: ["beauty"],
+        Home: ["home"]
+    };
+
+    products.forEach(product => {
+
+        const text = product.innerText.toLowerCase();
+
+        const matches = keywords[category].some(keyword =>
+            text.includes(keyword)
+        );
+
+        product.style.display = matches ? "" : "none";
+
+    });
 
 }
 
