@@ -1,12 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Deal Hunter | Shop Smarter</title><style>
 
-<title>Deal Hunter | Shop Smarter</title>
-
-<style>
 * {
     margin: 0;
     padding: 0;
@@ -128,6 +123,12 @@ section {
     padding: 20px 5px;
     text-align: center;
     cursor: pointer;
+    transition: .2s;
+}
+
+.category:hover {
+    border-color: #c4ff35;
+    transform: translateY(-4px);
 }
 
 .category div {
@@ -188,6 +189,12 @@ section {
     color: #aaaab8;
     font-size: 13px;
     margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.card h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
 }
 
 .buy {
@@ -232,6 +239,7 @@ footer {
 }
 
 @media(max-width: 650px) {
+
     .categories {
         grid-template-columns: repeat(3, 1fr);
     }
@@ -256,238 +264,347 @@ footer {
     .hero {
         padding: 50px 5%;
     }
+
 }
 
 @media(max-width: 360px) {
+
     .products {
         grid-template-columns: 1fr;
     }
+
 }
-</style>
-</head>
 
-<body>
+</style></head><body><header><div class="logo">
+    ⚡ DEAL <span>HUNTER</span>
+</div>
 
-<header>
-    <div class="logo">⚡ DEAL <span>HUNTER</span></div>
+<select id="country">
+    <option value="IN">🇮🇳 India</option>
+    <option value="US">🇺🇸 USA</option>
+</select>
 
-    <select id="country">
-        <option value="IN">🇮🇳 India</option>
-        <option value="US">🇺🇸 USA</option>
-    </select>
-</header>
+</header><div class="hero"><div class="tag">
+    🔥 THE INTERNET'S DEAL SPOT
+</div>
 
-<div class="hero">
+<h1>
+    Less Spending.<br>
+    <span>More Living.</span>
+</h1>
 
-    <div class="tag">🔥 THE INTERNET'S DEAL SPOT</div>
+<p>
+    Discover trending products without breaking the bank.
+</p>
 
-    <h1>Less Spending.<br>
-    <span>More Living.</span></h1>
+<div class="search">
 
-    <p>Discover trending products without breaking the bank.</p>
+    <input
+    id="searchInput"
+    type="text"
+    placeholder="Search what you're looking for...">
 
-    <div class="search">
-        <input id="searchInput"
-        type="text"
-        placeholder="Search what you're looking for...">
+    <button onclick="searchAmazon()">
+        Search
+    </button>
 
-        <button onclick="searchAmazon()">Search</button>
+</div>
+
+</div><section><h2 class="section-title">
+    Explore Your Vibe ✨
+</h2>
+
+<div class="categories">
+
+    <div class="category" onclick="searchCategory('Electronics')">
+        <div>🎧</div>
+        <p>Tech</p>
+    </div>
+
+    <div class="category" onclick="searchCategory('Fashion')">
+        <div>👟</div>
+        <p>Fashion</p>
+    </div>
+
+    <div class="category" onclick="searchCategory('Gaming')">
+        <div>🎮</div>
+        <p>Gaming</p>
+    </div>
+
+    <div class="category" onclick="searchCategory('Beauty')">
+        <div>💄</div>
+        <p>Beauty</p>
+    </div>
+
+    <div class="category" onclick="searchCategory('Home')">
+        <div>🏠</div>
+        <p>Home</p>
     </div>
 
 </div>
 
-<section>
+</section><section><h2 class="section-title">
+    Trending Picks 🔥
+</h2>
 
-    <h2 class="section-title">Explore Your Vibe ✨</h2>
+<div class="products">
 
-    <div class="categories">
+    <!-- NOISE MASTER BUDS -->
 
-        <div class="category" onclick="searchCategory('Electronics')">
-            <div>🎧</div><p>Tech</p>
-        </div>
+    <div class="card">
 
-        <div class="category" onclick="searchCategory('Fashion')">
-            <div>👟</div><p>Fashion</p>
-        </div>
+        <img
+        src="61zXoWdIVsL._SL1500_.jpg"
+        alt="Noise Master Buds 2"
+        style="object-fit:contain;">
 
-        <div class="category" onclick="searchCategory('Gaming')">
-            <div>🎮</div><p>Gaming</p>
-        </div>
+        <div class="card-content">
 
-        <div class="category" onclick="searchCategory('Beauty')">
-            <div>💄</div><p>Beauty</p>
-        </div>
+            <span class="badge">
+                TECH • FEATURED
+            </span>
 
-        <div class="category" onclick="searchCategory('Home')">
-            <div>🏠</div><p>Home</p>
+            <h3>Noise Master Buds 2</h3>
+
+            <p>
+                Premium wireless earbuds with Sound by Bose.
+                Experience powerful sound and an immersive
+                listening experience.
+            </p>
+
+            <h2>₹6,999</h2>
+
+            <p>⭐ 3.8/5 Rating</p>
+
+            <a class="buy"
+            href="https://www.amazon.in/Noise-Bluetooth-Long-Hour-AirWaveTM-Situational/dp/B0H9SPMFHM?pd_rd_w=JOEe9&amp;content-id=amzn1.sym.e8c4e9fa-b01e-4fcd-baf4-e39b1f74d04d%3Aamzn1.symc.30e3dbb4-8dd8-4bad-b7a1-a45bcdbc49b8&amp;pf_rd_p=e8c4e9fa-b01e-4fcd-baf4-e39b1f74d04d&amp;pf_rd_r=9XF98G6RDVRH941Q80EG&amp;pd_rd_wg=k3sWj&amp;pd_rd_r=a805c73f-1ce4-4cf2-b22b-2fbacb370b86&amp;pd_rd_i=B0H9SPMFHM&amp;th=1&amp;linkCode=ll2&amp;tag=dealhunte045a-21&amp;linkId=ce67d3acd848bcdc095e13ccf625c962&amp;ref_=as_li_ss_tl"
+            target="_blank"
+            rel="nofollow sponsored noopener">
+
+                🛒 BUY NOW ↗
+
+            </a>
+
         </div>
 
     </div>
 
-</section>
+    <!-- THE ORDINARY BEAUTY PRODUCT -->
 
-<section>
+    <div class="card">
 
-    <h2 class="section-title">Trending Picks 🔥</h2>
+        <img
+        src="71R30DHRa9L._SL1500_.jpg"
+        alt="The Ordinary Niacinamide Serum"
+        style="object-fit:contain; background:white;">
 
-    <div class="products">
+        <div class="card-content">
 
-        <!-- FIRST AFFILIATE PRODUCT -->
+            <span class="badge">
+                BEAUTY • FEATURED
+            </span>
 
-        <div class="card"> <img src="61zXoWdIVsL._SL1500_.jpg"
-alt="Noise Master Buds 2"
-style="width:100%; height:220px; object-fit:contain;">
+            <h3>
+                The Ordinary Niacinamide 10% + Zinc 1%
+            </h3>
 
-<div class="card-content">
+            <p>
+                Advanced skincare for smoother-looking skin.
+            </p>
 
-    <span class="badge">TECH • FEATURED</span>
+            <a class="buy"
+            href="https://link.amazon/B06l4ArXI"
+            target="_blank"
+            rel="nofollow sponsored noopener">
 
-    <h3>Noise Master Buds 2</h3>
+                🛒 BUY NOW ↗
 
-    <p>Premium wireless earbuds with Sound by Bose. Experience powerful sound and an immersive listening experience.</p>
+            </a>
 
-    <h2>₹6,999</h2>
-
-    <p>⭐ 3.8/5 Rating</p>
-
-    <a class="buy"
-    href="https://www.amazon.in/Noise-Bluetooth-Long-Hour-AirWaveTM-Situational/dp/B0H9SPMFHM?pd_rd_w=JOEe9&amp;content-id=amzn1.sym.e8c4e9fa-b01e-4fcd-baf4-e39b1f74d04d%3Aamzn1.symc.30e3dbb4-8dd8-4bad-b7a1-a45bcdbc49b8&amp;pf_rd_p=e8c4e9fa-b01e-4fcd-baf4-e39b1f74d04d&amp;pf_rd_r=9XF98G6RDVRH941Q80EG&amp;pd_rd_wg=k3sWj&amp;pd_rd_r=a805c73f-1ce4-4cf2-b22b-2fbacb370b86&amp;pd_rd_i=B0H9SPMFHM&amp;th=1&amp;linkCode=ll2&amp;tag=dealhunte045a-21&amp;linkId=ce67d3acd848bcdc095e13ccf625c962&amp;ref_=as_li_ss_tl"
-    target="_blank"
-    rel="nofollow sponsored noopener">
-
-    🛒 BUY NOW ↗
-
-    </a>
-
-</div>
-
-        </div>
-
-
-       
-    <!-- OTHER PRODUCTS -->
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
-            alt="Watch">
-
-            <div class="card-content">
-                <span class="badge">STYLE</span>
-                <h3>Stylish Watches</h3>
-                <p>Upgrade your everyday look.</p>
-
-                <a class="buy"
-                href="https://www.amazon.in/s?k=stylish+watches"
-                target="_blank">Explore Deals ↗</a>
-            </div>
-        </div>
-        <div class="product-card">
-
-    <img src="71R30DHRa9L._SL1500_.jpg"
-    alt="The Ordinary Niacinamide Serum">
-
-    <h3>The Ordinary Niacinamide 10% + Zinc 1%</h3>
-
-    <p>Advanced skincare for smoother-looking skin.</p>
-
-    <a class="buy"
-    href="https://link.amazon/B06l4ArXI"
-    target="_blank"
-    rel="nofollow sponsored noopener">
-
-    🛒 BUY NOW ↗
-
-    </a>
-
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=600"
-            alt="Gaming">
-
-            <div class="card-content">
-                <span class="badge">GAMING</span>
-                <h3>Gaming Accessories</h3>
-                <p>Level up your gaming setup.</p>
-
-                <a class="buy"
-                href="https://www.amazon.in/s?k=gaming+accessories"
-                target="_blank">Explore Deals ↗</a>
-            </div>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
-            alt="Sneakers">
-
-            <div class="card-content">
-                <span class="badge">FASHION</span>
-                <h3>Fresh Sneakers</h3>
-                <p>Find your next favourite pair.</p>
-
-                <a class="buy"
-                href="https://www.amazon.in/s?k=sneakers"
-                target="_blank">Explore Deals ↗</a>
-            </div>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600"
-            alt="Camera">
-
-            <div class="card-content">
-                <span class="badge">CREATOR</span>
-                <h3>Creator Gadgets</h3>
-                <p>Gear up for your next big idea.</p>
-
-                <a class="buy"
-                href="https://www.amazon.in/s?k=creator+gadgets"
-                target="_blank">Explore Deals ↗</a>
-            </div>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600"
-            alt="Lifestyle bottle">
-
-            <div class="card-content">
-                <span class="badge">LIFESTYLE</span>
-                <h3>Everyday Essentials</h3>
-                <p>Discover useful everyday products.</p>
-
-                <a class="buy"
-                href="https://www.amazon.in/s?k=lifestyle+essentials"
-                target="_blank">Explore Deals ↗</a>
-            </div>
         </div>
 
     </div>
 
-</section>
+    <!-- WATCHES -->
 
-<div class="banner">
+    <div class="card">
 
-    <h2>Your Money. Your Rules. 💚</h2>
+        <img
+        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+        alt="Stylish Watches">
 
-    <p>Find cool products. Shop smarter. Live better.</p>
+        <div class="card-content">
+
+            <span class="badge">STYLE</span>
+
+            <h3>Stylish Watches</h3>
+
+            <p>
+                Upgrade your everyday look.
+            </p>
+
+            <a class="buy"
+            href="https://www.amazon.in/s?k=stylish+watches"
+            target="_blank"
+            rel="noopener">
+
+                Explore Deals ↗
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- GAMING -->
+
+    <div class="card">
+
+        <img
+        src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=600"
+        alt="Gaming Accessories">
+
+        <div class="card-content">
+
+            <span class="badge">GAMING</span>
+
+            <h3>Gaming Accessories</h3>
+
+            <p>
+                Level up your gaming setup.
+            </p>
+
+            <a class="buy"
+            href="https://www.amazon.in/s?k=gaming+accessories"
+            target="_blank"
+            rel="noopener">
+
+                Explore Deals ↗
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- SNEAKERS -->
+
+    <div class="card">
+
+        <img
+        src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+        alt="Sneakers">
+
+        <div class="card-content">
+
+            <span class="badge">FASHION</span>
+
+            <h3>Fresh Sneakers</h3>
+
+            <p>
+                Find your next favourite pair.
+            </p>
+
+            <a class="buy"
+            href="https://www.amazon.in/s?k=sneakers"
+            target="_blank"
+            rel="noopener">
+
+                Explore Deals ↗
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- CREATOR GADGETS -->
+
+    <div class="card">
+
+        <img
+        src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600"
+        alt="Creator Gadgets">
+
+        <div class="card-content">
+
+            <span class="badge">CREATOR</span>
+
+            <h3>Creator Gadgets</h3>
+
+            <p>
+                Gear up for your next big idea.
+            </p>
+
+            <a class="buy"
+            href="https://www.amazon.in/s?k=creator+gadgets"
+            target="_blank"
+            rel="noopener">
+
+                Explore Deals ↗
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- LIFESTYLE -->
+
+    <div class="card">
+
+        <img
+        src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600"
+        alt="Lifestyle Bottle">
+
+        <div class="card-content">
+
+            <span class="badge">LIFESTYLE</span>
+
+            <h3>Everyday Essentials</h3>
+
+            <p>
+                Discover useful everyday products.
+            </p>
+
+            <a class="buy"
+            href="https://www.amazon.in/s?k=lifestyle+essentials"
+            target="_blank"
+            rel="noopener">
+
+                Explore Deals ↗
+
+            </a>
+
+        </div>
+
+    </div>
 
 </div>
 
-<footer>
+</section><div class="banner"><h2>Your Money. Your Rules. 💚</h2>
 
-    <div class="logo">⚡ DEAL HUNTER</div>
+<p>
+    Find cool products. Shop smarter. Live better.
+</p>
 
-    <p>Find your next favourite deal.</p>
+</div><footer><div class="logo">
+    ⚡ DEAL HUNTER
+</div>
 
-    <p>
+<p>
+    Find your next favourite deal.
+</p>
+
+<p>
     As an Amazon Associate, we earn from qualifying purchases.
-    </p>
+</p>
 
-    <p>© 2026 Deal Hunter. All rights reserved.</p>
+<p>
+    © 2026 Deal Hunter. All rights reserved.
+</p>
 
-</footer>
-
-<script>
+</footer><script>
 
 function getAmazon() {
 
@@ -506,17 +623,21 @@ function searchAmazon() {
         return;
     }
 
-    window.open(getAmazon() + encodeURIComponent(query), "_blank");
+    window.open(
+        getAmazon() + encodeURIComponent(query),
+        "_blank"
+    );
 
 }
 
 function searchCategory(category) {
 
-    window.open(getAmazon() + encodeURIComponent(category), "_blank");
+    window.open(
+        getAmazon() + encodeURIComponent(category),
+        "_blank"
+    );
 
 }
 
-</script>
-
-</body>
+</script></body>
 </html>
