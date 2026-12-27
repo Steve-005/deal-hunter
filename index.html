@@ -128,12 +128,6 @@ section {
     padding: 20px 5px;
     text-align: center;
     cursor: pointer;
-    transition: .2s;
-}
-
-.category:hover {
-    border-color: #c4ff35;
-    transform: translateY(-4px);
 }
 
 .category div {
@@ -284,6 +278,7 @@ footer {
 </header>
 
 <div class="hero">
+
     <div class="tag">🔥 THE INTERNET'S DEAL SPOT</div>
 
     <h1>Less Spending.<br>
@@ -298,12 +293,15 @@ footer {
 
         <button onclick="searchAmazon()">Search</button>
     </div>
+
 </div>
 
 <section>
+
     <h2 class="section-title">Explore Your Vibe ✨</h2>
 
     <div class="categories">
+
         <div class="category" onclick="searchCategory('Electronics')">
             <div>🎧</div><p>Tech</p>
         </div>
@@ -323,26 +321,46 @@ footer {
         <div class="category" onclick="searchCategory('Home')">
             <div>🏠</div><p>Home</p>
         </div>
+
     </div>
+
 </section>
 
 <section>
+
     <h2 class="section-title">Trending Picks 🔥</h2>
 
     <div class="products">
 
+        <!-- FIRST AFFILIATE PRODUCT -->
+
         <div class="card">
+
             <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
-            alt="Headphones">
+            alt="Wireless headphones">
 
             <div class="card-content">
-                <span class="badge">TECH</span>
-                <h3>Wireless Headphones</h3>
-                <p>Find headphones for your everyday vibe.</p>
-                <a class="buy" href="https://www.amazon.in/s?k=wireless+headphones"
-                target="_blank">Explore Deals ↗</a>
+
+                <span class="badge">TECH • FEATURED</span>
+
+                <h3>Noise Master Buds 2</h3>
+
+                <p>Explore Noise wireless earbuds with Sound by Bose.</p>
+
+                <a class="buy"
+                href="https://www.amazon.in/Noise-Bluetooth-Long-Hour-AirWaveTM-Situational/dp/B0H9SPMFHM?pd_rd_w=JOEe9&amp;content-id=amzn1.sym.e8c4e9fa-b01e-4fcd-baf4-e39b1f74d04d%3Aamzn1.symc.30e3dbb4-8dd8-4bad-b7a1-a45bcdbc49b8&amp;pf_rd_p=e8c4e9fa-b01e-4fcd-baf4-e39b1f74d04d&amp;pf_rd_r=9XF98G6RDVRH941Q80EG&amp;pd_rd_wg=k3sWj&amp;pd_rd_r=a805c73f-1ce4-4cf2-b22b-2fbacb370b86&amp;pd_rd_i=B0H9SPMFHM&amp;th=1&amp;linkCode=ll2&amp;tag=dealhunte045a-21&amp;linkId=ce67d3acd848bcdc095e13ccf625c962&amp;ref_=as_li_ss_tl"
+                target="_blank"
+                rel="nofollow sponsored noopener">
+
+                Check Price on Amazon ↗
+
+                </a>
+
             </div>
+
         </div>
+
+        <!-- OTHER PRODUCTS -->
 
         <div class="card">
             <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
@@ -352,7 +370,9 @@ footer {
                 <span class="badge">STYLE</span>
                 <h3>Stylish Watches</h3>
                 <p>Upgrade your everyday look.</p>
-                <a class="buy" href="https://www.amazon.in/s?k=stylish+watches"
+
+                <a class="buy"
+                href="https://www.amazon.in/s?k=stylish+watches"
                 target="_blank">Explore Deals ↗</a>
             </div>
         </div>
@@ -365,7 +385,9 @@ footer {
                 <span class="badge">GAMING</span>
                 <h3>Gaming Accessories</h3>
                 <p>Level up your gaming setup.</p>
-                <a class="buy" href="https://www.amazon.in/s?k=gaming+accessories"
+
+                <a class="buy"
+                href="https://www.amazon.in/s?k=gaming+accessories"
                 target="_blank">Explore Deals ↗</a>
             </div>
         </div>
@@ -378,7 +400,9 @@ footer {
                 <span class="badge">FASHION</span>
                 <h3>Fresh Sneakers</h3>
                 <p>Find your next favourite pair.</p>
-                <a class="buy" href="https://www.amazon.in/s?k=sneakers"
+
+                <a class="buy"
+                href="https://www.amazon.in/s?k=sneakers"
                 target="_blank">Explore Deals ↗</a>
             </div>
         </div>
@@ -391,7 +415,9 @@ footer {
                 <span class="badge">CREATOR</span>
                 <h3>Creator Gadgets</h3>
                 <p>Gear up for your next big idea.</p>
-                <a class="buy" href="https://www.amazon.in/s?k=creator+gadgets"
+
+                <a class="buy"
+                href="https://www.amazon.in/s?k=creator+gadgets"
                 target="_blank">Explore Deals ↗</a>
             </div>
         </div>
@@ -404,39 +430,51 @@ footer {
                 <span class="badge">LIFESTYLE</span>
                 <h3>Everyday Essentials</h3>
                 <p>Discover useful everyday products.</p>
-                <a class="buy" href="https://www.amazon.in/s?k=lifestyle+essentials"
+
+                <a class="buy"
+                href="https://www.amazon.in/s?k=lifestyle+essentials"
                 target="_blank">Explore Deals ↗</a>
             </div>
         </div>
 
     </div>
+
 </section>
 
 <div class="banner">
+
     <h2>Your Money. Your Rules. 💚</h2>
+
     <p>Find cool products. Shop smarter. Live better.</p>
+
 </div>
 
 <footer>
+
     <div class="logo">⚡ DEAL HUNTER</div>
 
     <p>Find your next favourite deal.</p>
 
     <p>
-    As an Amazon Associate, we may earn from qualifying purchases.
+    As an Amazon Associate, we earn from qualifying purchases.
     </p>
 
     <p>© 2026 Deal Hunter. All rights reserved.</p>
+
 </footer>
 
 <script>
+
 function getAmazon() {
+
     return document.getElementById("country").value === "US"
         ? "https://www.amazon.com/s?k="
         : "https://www.amazon.in/s?k=";
+
 }
 
 function searchAmazon() {
+
     const query = document.getElementById("searchInput").value.trim();
 
     if (!query) {
@@ -445,24 +483,15 @@ function searchAmazon() {
     }
 
     window.open(getAmazon() + encodeURIComponent(query), "_blank");
+
 }
 
 function searchCategory(category) {
+
     window.open(getAmazon() + encodeURIComponent(category), "_blank");
+
 }
 
-document.getElementById("country").addEventListener("change", function() {
-    const isUS = this.value === "US";
-
-    document.querySelectorAll(".buy").forEach(function(button) {
-        const query = button.getAttribute("href").split("/s?k=")[1];
-        const base = isUS
-            ? "https://www.amazon.com/s?k="
-            : "https://www.amazon.in/s?k=";
-
-        button.href = base + query;
-    });
-});
 </script>
 
 </body>
